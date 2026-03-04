@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ADITYA COLLEGE OF ENGINGEERING AND TECHNOLOGY</title>
+</head>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+}
+
+    body{
+        background-color: darkorange;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Verdana, sans-serif;
+        font-size: 10px;
+        font-weight: bold;
+        overflow-x: hidden;
+        padding-bottom: 80px;
+    }
+     .firstl{
+        padding: 30px;
+        /* margin-left: 10px; */
+        display: flex;
+        font-size: 15px;
+        background-color:rgb(209, 94, 0);
+        flex-wrap: wrap;
+        text-align: center;
+    }
+     .firstl button{
+        margin-left: 10px;
+        border-radius: 20px;
+        padding: 5px 5px;
+        color: white;
+        background-color: lightgreen;
+        cursor: pointer;
+        text-align: center;
+        border: 1px black solid;
+        animation: disco 1s infinite;
+        box-shadow: 10px 1px 30px rgba(0, 0, 0, 0.2);
+
+    }
+    @keyframes disco{
+        0% {background-color:red;}
+        20% {background-color: blue;}
+        40% {background-color: rgb(200, 255, 3);}
+        60% {background-color: rgb(0, 137, 2);}
+        80% {background-color: rgb(4, 52, 136);}
+        100% {background-color: black;}
+    }
+    #log{
+        padding: 10px;
+        container: flex;
+        height: 50px;
+        width: 100px;
+        color: white;
+        border-radius: 0px;
+        position: absolute;
+        top: 20px;
+        right: 80px;
+        background-color: blue;
+        text-align: center;
+        margin-left: 10px;
+        flex-wrap: nowrap;
+        cursor: pointer;
+    }
+    marquee{
+        padding: 5px 5px;
+        margin-top: -10px;
+        height: 10px;
+        font-size: small;
+        /* margin-left: 10px; */
+        color: rgb(255, 255, 255);
+        align-items: center;
+        background-color: rgb(21, 0, 43);
+    }
+    .top{
+        color: orange;
+        padding: 20px;
+        margin: 10px;
+        text-align: center; 
+       }
+    .imagg{
+        width: 200px;
+        height: 50px;
+    }
+    .header{
+        display: flex;
+        gap: 20px;
+        vertical-align: center;
+        text-align: center;
+        padding: 10px;
+        background-color: white;
+    }
+    .buttons button{
+        font-weight: bolder;
+        margin-top: 10px;
+        padding: 10px;
+        margin-left: 20px;
+        border: 0px;
+        align-items: center;
+        background-color: white;
+        cursor: pointer;
+        transition:0.2s;
+    }
+    .buttons button:hover{
+        color: rgb(255, 166, 1);
+    }
+    .slider{
+        width: 100%;
+       overflow-x: hidden;
+    }
+    .slides{
+        width: 100%; 
+        display: flex;
+    }
+    .slides img{
+        width: 100%;
+        height: 600px;
+        position:relative;
+        animation: slide 10s infinite;   
+    }
+    .slides img:nth-child(1){
+        animation-delay: 0s;
+    }
+    .slides img:nth-child(2){
+        animation-delay: 10s;
+    }
+    .slides img:nth-child(3){
+        animation-delay: 20s;
+    }
+    .slides img:nth-child(4){
+        animation-delay: 30s;
+    }
+    .slides img:nth-child(5){
+        animation-delay: 40s;
+    }
+@keyframes slide{
+    10% { transform: translateX(0%);}
+    20% { transform: translateX(-100%);}
+    40% { transform: translateX(-200%);}
+    60% { transform: translateX(-300%);}
+    80% { transform: translateX(-400%);}
+    100% { transform: translateX(0%);}
+}
+.wa{
+    width:50px;
+    height:50px;
+    position:fixed;
+    bottom:40px;
+    left: 15px;
+    border-radius: 60% 60% 60% 60%;
+    z-index: 1;
+    cursor: pointer;
+    animation: jump 2s infinite;
+}
+.ig{
+    width:50px;
+    height:50px;
+    position:fixed;
+    bottom:40px;
+    right: 15px;
+    border-radius: 60% 60% 60% 60%;
+    z-index: 1;
+    cursor: pointer;
+    animation: jump 2s infinite;
+
+}
+@keyframes jump{
+    0% {transform: translateY(5px);}
+    50% {transform: translateY(-5px);}
+    100% {transform: translateY(5px);}
+}
+.botam{
+    text-align:center;
+    font-weight:bold;
+    font-size: 20px;
+    background-color: darkorange ;
+    position: fixed;
+    bottom: 0px;
+    color: white;
+    width: 100%;
+    padding: 20px 10px;
+    height: 30px;
+    align-items: center;
+}
+.botam button{
+    padding :10px;
+    color: white;
+    background-color: rgb(0, 0, 96);
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}br{
+    color: black;
+}
+.updatespage{
+    background-color: white;
+    width: 100%;
+    height:600px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 0px;
+}
+.events h4,.Circulars h4{
+    color: white;
+    font-weight: bold;
+    font-size: medium;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: darkorange;
+    width: 150px;
+    height:100px;
+}
+.events{
+    align-items: center;
+    text-align: center;
+    width: 25%;
+    height: 500px;
+    padding: 10px;
+    display:flex;
+     row-gap: 50px;
+    flex-direction: column;
+    font-size: medium;
+    font-style: italic;
+}
+.autoscroll{
+    height: 600px;
+    width: 100%;
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    border: 1px blue solid;
+    border-radius: 15px;
+    overflow:hidden;
+    position: relative;
+}
+.autoscroll p{
+    animation: scroll 20s infinite;
+}
+@keyframes scroll{
+    0% {transform: translateY(0px);}
+    100%{transform: translateY(-1100px)}
+}
+.Latestupdates{
+    align-items: center;
+    text-align: center;
+    width: 25%;
+    height: 500px;
+    display:flex;
+     row-gap: 50px;
+    flex-direction: column;
+    font-size: medium;
+    font-style: italic;
+}
+.fixedevent{
+    height: 500px;
+    width: 100%;
+    border: 1px blue solid;
+    border-radius: 15px;
+    display:flex;
+    position:relative;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.fixedevent h5{
+    font-size: medium;
+    font-weight: bold;
+    font-style: italic;
+    display:flex;
+    cursor: pointer;
+    margin-top: 30px;
+}
+.fixedevent p{
+    font-size: small;
+    font-weight:lighter;
+    font-style: normal;
+    display: none;
+    transition: max-height 0.4s ease;
+}
+.fixedevent h5:hover +p, .fixedevent p:hover{
+    display: block;
+}
+ .Latestupdates h4,.thub h4{
+    margin-top: 10px;
+   color: white;
+    font-weight: bold;
+    font-size: medium;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: darkorange;
+    width: 150px;
+    height:100px;
+}
+.Circulars{
+    align-items: center;
+    text-align: center;
+    width: 25%;
+    height: 500px;
+    padding: 10px;
+    display:flex;
+     row-gap: 50px;
+    flex-direction: column;
+    font-size: medium;
+    font-style: italic;
+}
+.autoscrolls{
+    height: 600px;
+    width: 100%;
+    gap: 50px;
+    display: flex;
+    flex-direction: column;
+    border: 1px blue solid;
+    border-radius: 15px;
+    overflow:hidden;
+    position: relative;
+}
+.autoscrolls p{
+    animation: scrolls 4s infinite;
+}
+@keyframes scrolls{
+    0% {transform: translateY(0px);}
+    100%{transform: translateY(-500px);}
+    0% {transform: translateY(0px);}
+}
+.thub h4{
+
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.thub {
+    display: flex;
+    align-items: right;
+    text-align: right;
+    justify-content: right;
+    display:block;
+    width: 25%;
+    height: 500px;
+}
+.thubimg{
+    height: 400px;
+    width: 100%;
+    display:flex;
+    position:relative;
+    overflow: hidden;
+    border: 1px blue solid;
+    border-radius: 15px;
+}
+.imageslide{
+    display: flex;
+    flex-direction:row;
+    animation: imagesslide 6s infinite;
+}
+.imageslide img{
+    width: 100%;
+    height: 100%;
+}
+@keyframes imagesslide {
+    0% {transform :translateX(0%)}
+    50% {transform :translateX(-100%)}
+    100% {transform :translateX(-200%)}
+}
+.features h2{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: darkorange;
+    color: white;
+    font-weight: bold;
+    font-size: medium;
+    width: 100px;
+    height: 50px;
+}
+.features{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+    height:90vh;
+    width: 100%;
+    background-color: rgb(0, 133, 169);
+}
+.featuresimgs{
+    display: grid;
+    grid-template-columns:repeat(5,1fr);
+     gap: 15px;
+}
+.feature:nth-child(-n+5) img{
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px black solid;
+    width: 100px;
+}
+.feature:nth-child(n+6) img{
+    margin-top: 20px;
+    grid-column:auto;
+    justify-content: center;
+    width: 300px;
+    height: auto;
+    gap: 20px;
+}
+.feature:nth-child(6){
+    grid-column: 2;
+}
+.feature:nth-child(7){
+    grid-column: 3;
+}
+.feature:nth-child(8){
+    grid-column: 4;
+}
+.features h4{
+    margin-top: 20px;
+    text-align:center;
+    font-weight: bold;
+    font-size: large;
+}
+.footer{
+    text-align: center;
+    font-size: medium;
+    background-color: rgb(0, 0, 96);
+    color: white;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.footer p{
+    text-align: left;
+    font-size: small;
+}
+.footer h4{
+    display: flex;
+    text-align: center; 
+    justify-content: right; 
+    align-items: center;
+
+} 
+
+</style>
+<body>
+    <p class="firstl">+91 99591 76665  | @adityacolegeenggtech@gmail.com |   
+        <span>
+             <button> INTERNATIONAL STUIDENTS</button>
+              | <button> AP_EAMCET CODE - ACET</button>
+               |  <button>NAAC</button> |
+                <button> ARIIA 2021-22 </button>
+        </span>
+         <select name="Logins" id="log" style="border: 1pc;" > 
+        <option value="LOGIN">LOGIN</option>
+         <option >My profile login</option>
+         <option>Target Login</option>
+        <option>My hub login</option>
+         <option>online class</option>
+         <option>Autonomous Exam portal</option>
+        <option>LMS login</option>
+        <option>Aditya mail</option>
+        <option>Student login</option>
+        <option>Parent login</option>
+        </select>
+    </p>
+    <div class=" header">
+        <img src="logo.png" alt="ADITYA LOGO" class="imagg">
+        <div class="buttons">
+            <button>HOME</button>
+             <button>About Us</button>
+            <button>Academics </button>
+            <button> Department</button>
+             <button>Research</button>
+            <button> Infrastructure</button>
+            <button>Collabration </button>
+            <button>Placement </button>
+            <button>Alumni </button>
+            <button>Contact Us</button>
+        </div>
+     </div>
+    <img src="Screenshot 2026-02-11 115849.png" alt="flash_news" width="100%" height="30px" >
+    <br>
+    <marquee direction="right" margin-top="1px" >For any complimants contact 24p31a42i5</marquee>
+    <marquee direction="left">Glimpses of the faculty programme on English launguage TEACHnology organised by ACET</marquee>
+    <div class ="slider">
+        <div class = "slides">
+        <img src="slide1.jpeg" alt="SLIDING IMAGES">
+        <img src="slide2.jpeg" alt="SLIDING IMAGES">
+        <img src="slide3.jpg" alt="SLIDING IMAGES">
+        <img src="slide4.jpg" alt="SLIDING IMAGES">
+        <img src="slide5.jpg" alt="SLIDING IMAGES">
+       </div>
+    </div>
+    <div class="updatespage">
+        <div class = "events">
+            <h4>EVENTS</h4>
+            <div class="autoscroll">
+            <p> <u style="color: red;">SEPT 14:</u> The registration link for EFx ACET is now live</p>
+            <p><u style="color: red;">Nov 10:</u> Internal Smart India Hackathon 2023</p>
+            <p><u style="color: red;">NOV 15:</u> Tech Fest "VEDA -2023"</p>
+            <p><u style="color: red;">DEC 20:</u> Rated 3.5 stars by "Annual Performance Rating of Institutions Innovation Council(IIC) for the academic year 2019-20.</p>
+            <p><u style="color: red;">DEC 28:</u> Second year sem exams</p>
+            <p><u style="color: red;">JAN 7:</u> Sankranthi Celebrations</p>
+            <p> <u style="color: red;">JAN 20:</u> Holi</p>
+            <p><u style="color: red;">FEB 14:</u> Hackathon Winners Announced</p>
+            <p> <u style="color: red;">SEPT 14:</u> The registration link for EFx ACET is now live</p>
+            <p><u style="color: red;">Nov 10:</u> Internal Smart India Hackathon 2023</p>
+            <p><u style="color: red;">NOV 15:</u> Tech Fest "VEDA -2023"</p>
+            <p><u style="color: red;">DEC 20:</u> Rated 3.5 stars by "Annual Performance Rating of Institutions Innovation Council(IIC) for the academic year 2019-20.</p>
+            <p><u style="color: red;">DEC 28:</u> Second year sem exams</p>
+            <p><u style="color: red;">JAN 7:</u> Sankranthi Celebrations</p>
+            <p> <u style="color: red;">JAN 20:</u> Holi</p>
+            <p><u style="color: red;">FEB 14:</u> Hackathon Winners Announced</p>
+            </div>
+        </div>
+        <div class="Latestupdates" title="Hover to see details">
+            <h4>LATEST UPDATES</h4>
+            <div class="fixedevent">
+                <h5>Important: I-I/I-II BTech Supplementary Exams JAN-2026 commencing from 05-01-2026, Jumbling center details.</h5>
+                <p><u>
+                    I-I/I-II BTech Supplementary Exams JAN-2026 commencing from 05-01-2026, Jumbling center details Circular attached.
+                     Hall tickets are to be collected from our college on 31-12-2025(Wednesday) without fail. Uniform, college Id card
+                      & hall ticket are mandatory for the exam. Mobile phones & any electronic gadgets are strictly prohibited at the 
+                      exam center.  </u> </p>
+                   
+                <h5>Important: II-I/II-II/III-I/III-II BTech Regular/Supplementary Exams APRIL-2025 commencing from 28-04-2025, Jumbling center details.</h5>
+                <p> <u>
+                    II-I/II-II/III-I/III-II BTech Regular/Supplementary Exams APRIL-2025 commencing from 28-04-2025, Jumbling center details Circular attached.
+                     Hall tickets are to be collected from our college on 26-04-2025(Saturday) without fail. Uniform, college Id card & hall ticket are mandato
+                     ry for the exam. Mobile phones & any electronic gadgets are strictly prohibited at the exam center.
+                     </u>
+                </p>
+                <h5>JNTUK_4-2 BTech Supplementary Exams APRIL-2025 commencing from 21-04-2025, Exam center circular</h5>
+                <p><u>
+                    All the students attending for 4-2 BTech Supplementary Exams APRIL-2025 commencing from 21-04-2025, Exam center circular attached. Hall
+                     tickets are to be collected from our college on 19-04-2025(Saturday) without fail. Uniform, college Id card & hall ticket are mandatory
+                      for the exam. Mobile phones & any electronic gadgets are strictly prohibited at the exam center. Download circular here.
+                </u>
+                    </p>
+                <h5>Time Table of 21_B.Tech_R16_R19_R20_Apr_May_2025</h5>
+                <p><u>
+                    Time Tables of II B.Tech I Semester (R16_R19_R20) Supplementary Examinations April/May 2025.
+                </u>
+                    </p>
+            </div>
+
+        </div>
+        <div class="Circulars">
+            <h4>CIRCULARS</h4>
+            <div class="autoscrolls">
+            <p>III B.Tech. -  II Semester Class Working Time Table for the Academic Year 2025-26</p>
+            <p>II B.Tech. - II Semester Class Working Time Table for the Academic Year 2025-26</p>
+            <p>II B.Tech. - I Semester Class Working Time Table for the Academic Year 2025-26</p>
+            <p>I B.Tech. - II Semester Class Working Time Table for the Academic Year 2025-26</p>
+            <p>I B.Tech. - I Semester Class Working Time Table for the Academic Year 2025-26</p>
+            <p>III B.Tech. - II Semester Class Working Time Table for the Academic Year 2025-26</p>
+        </div>
+       </div>
+       <div class="thub">
+          <h4>TECHNICAL HUB</h4>
+          <div class="thubimg">
+            <div class="imageslide">
+          <img src="skill up coder.png" alt="SKILL UP CODER">
+          <img src="t-shaped eng.png" alt="T-SHAPED ENGINEER">
+          <img src="owl coder.png" alt="OWL CODER">
+            </div>
+          </div>
+       </div>
+    </div>
+    <div class="features">
+       <h2>FEATURES</h2>
+    <div class="featuresimgs">
+        <div class="feature">
+            <img src="target.jfif">
+            <h4>TARGET</h4>
+        </div>
+        <div class="feature">
+            <img src="fees.jfif">
+            <h4>FEES PAYMENT</h4>
+        </div>
+        <div class="feature">
+            <img src="lms.jfif">
+            <h4>LMS</h4>
+        </div>
+        <div class="feature">
+            <img src="lib.png">
+            <h4>LIBRARY</h4>
+        </div>
+        <div class="feature">
+            <img src="login.png">
+            <h4>LOGIN</h4>
+        </div>
+        <div class="feature">
+            <img src="accreditions.jpg" alt="accreditions">
+            <h4>Accreditions</h4>
+        </div>
+        <div class="feature">
+            <img src="ugc.png" alt="UGC">
+            <h4>UGC</h4>
+        </div>
+        <div class="feature">
+            <img src="naacfinal.jpg" alt="NAAC">
+            <h4>NAAC</h4>
+        </div>
+    </div>
+</div>
+    <img src="walogo.jfif" alt="WA" class="wa" onclick="alert('Can\'t open Whatsapp')">
+    <img src="insta logo.jfif" alt="INSTA" class="ig" onclick="alert('Can\'t open Instagram')">
+   <h5 class="botam">
+    APPLY FOR ADMISSIONS NOW -> <button> JOIN NOW</button>
+   </h5>
+   <footer class="footer">
+    <p >Copyright © 2024 Aditya College of Engineering and Technology. All rights reserved.</p>  
+    <h4>Powered by <img src="T-Hub_logo.png" alt="Thub logo"></h4>
+    
+</footer>
+</body>
+</html>
